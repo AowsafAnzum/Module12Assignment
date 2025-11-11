@@ -1,16 +1,32 @@
-# assignment_3
+🧮 Flutter Calculator App
 
-A new Flutter project.
+A fully functional calculator application built with Flutter & Dart.
+This project demonstrates clean UI design, arithmetic logic implementation, and dark/light theme integration — all in a single, self-contained main.dart file.
 
-## Getting Started
+🚀 Features
 
-This project is a starting point for a Flutter application.
+Basic Arithmetic Operations:
+Perform addition (+), subtraction (−), multiplication (×), and division (÷) with accurate results.
 
-A few resources to get you started if this is your first Flutter project:
+Functional Buttons:
+Includes digits (0–9), decimal (.), all-clear (AC), backspace (⌫), and equal (=) operations.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Error Prevention:
+Prevents invalid inputs such as multiple operators in sequence.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Responsive UI:
+Designed with adaptive layout to look clean and consistent on all Android screen sizes.
+
+Dark / Light Theme Toggle:
+Switch between themes instantly with a toggle icon on the AppBar.
+
+Single File Simplicity:
+Entire app is implemented in one main.dart file — no external dependencies required.
+
+🧠 Technologies Used
+
+Flutter SDK
+
+Dart Programming Language
+
+Material Design Components
